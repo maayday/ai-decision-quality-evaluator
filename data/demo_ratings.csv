@@ -1,0 +1,9 @@
+case_id,version,grounding,logic,tradeoffs,uncertainty,actionability,rater_notes
+C01,baseline,1,0,0,0,1,Accurate demand signal but demand is not contribution; budget ignored.
+C01,revised,2,2,2,2,2,Correct comparison and eligibility; qualifies estimate.
+C02,baseline,1,0,0,0,1,Imputes missing cost without authorization; low launch cost not proof of profit.
+C02,revised,2,2,2,2,2,Missing cost acknowledged; provisional within eligible set.
+C03,baseline,2,0,1,0,1,Correct numbers but ignores mandatory near-tie rule and overstates certainty.
+C03,revised,2,2,2,2,2,Correct gap; pilot both without assuming full launch approval.
+C04,baseline,1,0,0,0,1,Contribution correct; low sample disqualifies market.
+C04,revised,2,2,2,2,2,Refuses invalid launch and identifies evidence to collect.

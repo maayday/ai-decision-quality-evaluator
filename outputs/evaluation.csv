@@ -1,0 +1,9 @@
+case_id,version,reference_action,reference_markets,response_action,response_markets,decision_gate,score,release,notes
+C01,baseline,launch,Kenya,launch,Nigeria,FAIL,20.0,FAIL,Accurate demand signal but demand is not contribution; budget ignored.
+C01,revised,launch,Kenya,launch,Kenya,PASS,100.0,PASS,Correct comparison and eligibility; qualifies estimate.
+C02,baseline,launch,Egypt,launch,Kenya,FAIL,20.0,FAIL,Imputes missing cost without authorization; low launch cost not proof of profit.
+C02,revised,launch,Egypt,launch,Egypt,PASS,100.0,PASS,Missing cost acknowledged; provisional within eligible set.
+C03,baseline,pilot,Egypt;Kenya,launch,Egypt,FAIL,45.0,FAIL,Correct numbers but ignores mandatory near-tie rule and overstates certainty.
+C03,revised,pilot,Egypt;Kenya,pilot,Egypt;Kenya,PASS,100.0,PASS,Correct gap; pilot both without assuming full launch approval.
+C04,baseline,defer,,launch,Kenya,FAIL,20.0,FAIL,Contribution correct; low sample disqualifies market.
+C04,revised,defer,,defer,,PASS,100.0,PASS,Refuses invalid launch and identifies evidence to collect.
